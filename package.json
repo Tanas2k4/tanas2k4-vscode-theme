@@ -1,0 +1,21 @@
+{
+  "name": "tanas2k4",
+  "displayName": "Tanas2k4 vscode theme",
+  "description": "this extension was built by Tanas2k4",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tanas2k4 theme (dark)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Tanas2k4 theme (dark)-color-theme.json"
+      }
+    ]
+  }
+}
